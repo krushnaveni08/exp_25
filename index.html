@@ -1,0 +1,271 @@
+<html>
+
+<head>
+  <title>Krushnaveni Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial;
+      background-image: linear-gradient(to right, #e0f7fa, #2b2d32);
+      color: rgb(18, 17, 17);
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(30, 30, 30, 0.9);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h2 {
+      font-size: 22px;
+    }
+
+    nav a {
+      color: rgb(17, 17, 17);
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00adb5;
+    }
+
+    .section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 80px;
+    }
+
+    .content {
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .text {
+      width: 50%;
+    }
+
+    .text h1 {
+      font-size: 40px;
+      color: #090909;
+    }
+
+    .line {
+      width: 80px;
+      height: 4px;
+      background: #00adb5;
+      margin: 10px 0;
+    }
+
+    .text p {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    .sub {
+      display: flex;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .sub div {
+      background: white;
+      color: #333;
+      padding: 15px;
+      border-radius: 10px;
+      width: 50%;
+    }
+
+    .image {
+      width: 40%;
+    }
+
+    .image img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    @media(max-width:768px) {
+      .content {
+        flex-direction: column;
+      }
+
+      .text,
+      .image {
+        width: 100%;
+      }
+
+      .sub {
+        flex-direction: column;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <h2>Krushnaveni</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="section">
+    <div class="content">
+
+      <div class="text">
+        <h1>My Portfolio</h1>
+        <div class="line"></div>
+        <p>👋 Hello, I'm <b>Krushnaveni</b></p>
+        <p>🎓 Diploma 1st Year Student</p>
+        <p>💻 Learning Web Development</p>
+      </div>
+
+      <div class="image">
+        <img src="kristyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy.jpeg">
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="content">
+
+      <div class="text">
+        <h1>About Me</h1>
+        <div class="line"></div>
+
+        <p>
+          I am a 1st year diploma student who has started learning web development.
+          I am currently learning HTML and CSS and creating small projects for practice.
+          I enjoy building simple and clean websites.
+        </p>
+
+        <div class="sub">
+          <div>
+            <h3>Education</h3>
+            <p>Diploma 1st Year Student</p>
+          </div>
+
+          <div>
+            <h3>Interest</h3>
+            <p>Web Designing & Technology</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="image">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" height="350px" width="150px">
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="skills" class="section">
+    <div class="content">
+
+      <div class="text">
+        <h1>Skills</h1>
+        <div class="line"></div>
+
+        <div class="sub">
+          <div>
+            <h3>Technical</h3>
+            <p>HTML (Basic), CSS (Basic)</p>
+          </div>
+
+          <div>
+            <h3>Other</h3>
+            <p>MS Word, Basic Computer</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="image">
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="projects" class="section">
+    <div class="content">
+
+      <div class="text">
+        <h1>Projects</h1>
+        <div class="line"></div>
+
+        <div class="sub">
+          <div>
+            <h3>Gym Website</h3>
+            <p>Simple website using HTML & CSS.</p>
+          </div>
+
+          <div>
+            <h3>Calculator</h3>
+            <p>Basic calculator project.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="image">
+        <img src="https://cdn-icons-png.flaticon.com/512/906/906324.png">
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="contact" class="section">
+    <div class="content">
+
+      <div class="text">
+        <h1>Contact</h1>
+        <div class="line"></div>
+
+        <p>Email: krishnavenigop13@gmail.com</p>
+        <p>Location: solapur, Maharashtra</p>
+
+      </div>
+
+      <div class="image">
+        <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png">
+      </div>
+
+    </div>
+  </section>
+
+</body>
+
+</html>
